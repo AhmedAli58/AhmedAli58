@@ -22,13 +22,14 @@ decisions.
 
 **Data and automation:** Python, SQL, pandas, scikit-learn, Jupyter
 
-**Growth operations:** Clay, GPT automation, n8n, Notion, Gmail workflows
+**Growth operations:** Clay, AI-assisted prospecting, Gmail outreach, n8n, Notion
 **Technical practices:** reproducible experiments, unit tests, Git, GitHub Actions
 
 ## Selected results
 
 - Built Clay lead lists for a US startup: 250 companies and 600 contacts.
-- Automated brand outreach with GPT and Gmail: 85 brands pitched and an AOC partnership closed.
+- Used GPT with a metrics brief and Gmail to identify and pitch 85 relevant brands;
+  secured an AOC monitor partnership.
 - Grew Instagram to 6,500 followers in 3 months; top video reached 123K views.
 - Built and documented an end-to-end TCGA RNA-seq ML pipeline with leakage checks.
 
