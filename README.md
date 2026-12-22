@@ -1,13 +1,32 @@
 # Ahmed Ali
 
-M.Sc. Chemical Biotechnology, TUM. Business development, growth and operations.
+M.Sc. Chemical Biotechnology at TUM · Munich, Germany
 
-Proof of work:
-- Built Clay lead lists for a US startup: 250 companies, 600 contacts
-- Automated brand outreach with GPT and Gmail: 85 brands pitched, AOC partnership closed
-- Grew Instagram to 6,500 followers in 3 months, top video 123K views
-- Cleaned operational data in Python and tracked KPIs in SQL
+Business development and growth professional with hands-on Python and SQL experience.
+I build practical automation, analyze operational data, and turn findings into measurable
+decisions.
 
-Stack: Clay, Python, SQL, n8n, Notion.
+## Featured work
 
-Looking for BD, Growth or Founder Associate roles in Germany from January 2027.
+- [Protein fitness optimization](https://github.com/AhmedAli58/protein-fitness-ga) -
+  reproducible genetic-algorithm experiments comparing Random and ESM-guided mutations
+  across Pab1 and AMIE protein targets.
+- [TCGA cancer classification](https://github.com/AhmedAli58/tcga-cancer-classification) -
+  patient-grouped RNA-seq classification, nested cross-validation, and cross-cancer
+  gene comparison for BRCA and LUAD.
+
+## Skills
+
+**Data and automation:** Python, SQL, pandas, scikit-learn, Jupyter
+
+**Growth operations:** Clay, GPT automation, n8n, Notion, Gmail workflows
+**Technical practices:** reproducible experiments, unit tests, Git, GitHub Actions
+
+## Selected results
+
+- Built Clay lead lists for a US startup: 250 companies and 600 contacts.
+- Automated brand outreach with GPT and Gmail: 85 brands pitched and an AOC partnership closed.
+- Grew Instagram to 6,500 followers in 3 months; top video reached 123K views.
+- Built and documented an end-to-end TCGA RNA-seq ML pipeline with leakage checks.
+
+Looking for Business Development, Growth, or Founder Associate roles in Germany.
