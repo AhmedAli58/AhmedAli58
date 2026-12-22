@@ -1,5 +1,8 @@
 # Ahmed Ali
 
+[![Protein fitness GA](https://github.com/AhmedAli58/protein-fitness-ga/actions/workflows/ci.yml/badge.svg)](https://github.com/AhmedAli58/protein-fitness-ga/actions)
+[![TCGA classification](https://github.com/AhmedAli58/tcga-cancer-classification/actions/workflows/ci.yml/badge.svg)](https://github.com/AhmedAli58/tcga-cancer-classification/actions)
+
 M.Sc. Chemical Biotechnology at TUM · Munich, Germany
 
 Business development and growth professional with hands-on Python and SQL experience.
