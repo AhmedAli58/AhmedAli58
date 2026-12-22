@@ -28,9 +28,9 @@ decisions.
 ## Selected results
 
 - Built Clay lead lists for a US startup: 250 companies and 600 contacts.
-- Tested brand outreach beyond follower count: used audience demographics and product
-  fit to identify and pitch 85 relevant brands with GPT and Gmail; got AOC involved
-  in a product use case.
+- Tested brand outreach beyond follower count, using audience demographics and product
+  fit to target brands for customer relevance; pitched 85 brands with GPT and Gmail
+  and got AOC involved in a product use case.
 - Grew Instagram to 6,500 followers in 3 months; top video reached 123K views.
 - Built and documented an end-to-end TCGA RNA-seq ML pipeline with leakage checks.
 
