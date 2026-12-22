@@ -28,10 +28,13 @@ decisions.
 ## Selected results
 
 - Built Clay lead lists for a US startup: 250 companies and 600 contacts.
-- Tested brand outreach beyond follower count, using audience demographics and product
-  fit to target brands for customer relevance; pitched 85 brands with GPT and Gmail
-  and got AOC involved in a product use case.
-- Grew Instagram to 6,500 followers in 3 months; top video reached 123K views.
+- Grew an Instagram page from 0 to 6,500 followers in 3 months; best video reached 123K views.
+- Connected GPT with Gmail and Google Drive to support brand outreach and replies.
+  Targeted on audience demographics and product fit; pitched 85 brands, received
+  3 barter offers, and accepted an AOC U27E4CV monitor worth about €300.
+- Piloted brand-deal support for small German creators: pitched 47 and onboarded 3.
+- Ran two paid 1:1 consultations (€25 each) helping international students plan a move
+  to Germany and prepare for studying there.
 - Built and documented an end-to-end TCGA RNA-seq ML pipeline with leakage checks.
 
 Looking for Business Development, Growth, or Founder Associate roles in Germany.
