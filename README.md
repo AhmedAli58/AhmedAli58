@@ -5,6 +5,10 @@
 
 M.Sc. Chemical Biotechnology at TUM · Munich, Germany
 
+[LinkedIn](https://www.linkedin.com/in/ahmedali79x/) · [Instagram @ahmedboldy](https://www.instagram.com/ahmedboldy/)
+
+Open to Growth, Business Development, and Founder Associate roles in Germany.
+
 Business development and growth professional with hands-on Python and SQL experience.
 I build practical automation, analyze operational data, and turn findings into measurable
 decisions.
@@ -23,6 +27,7 @@ decisions.
 **Data and automation:** Python, SQL, pandas, scikit-learn, Jupyter
 
 **Growth operations:** Clay, AI-assisted prospecting, Gmail outreach, n8n, Notion
+
 **Technical practices:** reproducible experiments, unit tests, Git, GitHub Actions
 
 ## Selected results
@@ -36,5 +41,3 @@ decisions.
 - Ran two paid 1:1 consultations (€25 each) helping international students plan a move
   to Germany and prepare for studying there.
 - Built and documented an end-to-end TCGA RNA-seq ML pipeline with leakage checks.
-
-Looking for Business Development, Growth, or Founder Associate roles in Germany.
