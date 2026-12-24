@@ -29,7 +29,7 @@ decisions.
 
 - Built Clay lead lists for a US startup: 250 companies and 600 contacts.
 - Grew an Instagram page from 0 to 6,500 followers in 3 months; best video reached 123K views.
-- Connected GPT with Gmail and Google Drive to support brand outreach and replies.
+- Connected GPT with Gmail and Google Drive to automate brand outreach and replies.
   Targeted on audience demographics and product fit; pitched 85 brands, received
   3 barter offers, and accepted an AOC U27E4CV monitor worth about €300.
 - Piloted brand-deal support for small German creators: pitched 47 and onboarded 3.
