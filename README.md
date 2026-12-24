@@ -13,7 +13,7 @@ I build Python/SQL data pipelines and n8n AI automations for biotech, operations
 
 - [Protein fitness optimization](https://github.com/AhmedAli58/protein-fitness-ga) – a genetic algorithm comparing random and ESM-guided mutations across PetB1 and AME protein targets.
 - [TCGA cancer classification](https://github.com/AhmedAli58/tcga-cancer-classification) – patient-grouped RNA-seq classification with nested cross-validation and cross-cancer gene comparison for BRCA and LUAD.
-- AI & n8n workflow automations – automated multi-feed news signal filtering (n8n, Groq, Google Sheets, Slack/Telegram) and rate-limited AI outbound research pipelines. [Repo link]
+• n8n AI Automations – automated multi-feed news signal filtering and deduplication pipeline built with n8n, Groq, Google Sheets, Slack, and Telegram.
 
 ## Skills
 
